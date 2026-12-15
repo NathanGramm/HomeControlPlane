@@ -12,6 +12,8 @@ services:
       - /home/user/homelab/config/cache:/cache
       - /mnt/storage4t/movies/final:/data/movies
       - /mnt/storage4t/tv:/data/tv
+      - /mnt/storage4t/kids-movies:/data/kids-movies
+      - /mnt/storage4t/kids-tv:/data/kids-tv
     ports:
       - 8096:8096
     restart: unless-stopped
