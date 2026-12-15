@@ -14,6 +14,7 @@ services:
       - /mnt/storage4t/tv:/data/tv
       - /mnt/storage4t/kids-movies:/data/kids-movies
       - /mnt/storage4t/kids-tv:/data/kids-tv
+      - /mnt/storage4t/rips/encoded:/data/staging
     ports:
       - 8096:8096
     restart: unless-stopped
