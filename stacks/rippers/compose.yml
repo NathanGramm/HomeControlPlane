@@ -26,7 +26,7 @@ services:
       - /mnt/storage4t/movies/raw:/watch:rw
       - /mnt/storage4t/movies/final:/output:rw
     environment:
-      - AUTOMATED_CONVERSION_PRESET=Very Fast 1080p30
-      - AUTOMATED_CONVERSION_FORMAT=mp4
+      - AUTOMATED_CONVERSION_PRESET=My Presets/Nateflix
+      - AUTOMATED_CONVERSION_FORMAT=mkv
       - AUTOMATED_CONVERSION_KEEP_SOURCE=0
     restart: unless-stopped
